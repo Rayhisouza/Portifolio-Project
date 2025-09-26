@@ -1,0 +1,121 @@
+/* geral */
+*{ margin: 0; padding: 0; box-sizing: border-box ;font-family: "Playfair Display", serif;}
+
+body{background-color: rgb(0, 0,0 ); height: 100vh;}
+
+.layout{ max-width: 80em; margin: 0 auto;}
+
+.flex{display: flex;}
+
+.button-projects button{padding:1.25em 3.125em;font-size: 1.125em; font-weight: 600; background-color: rgb(7, 17, 150); border: 0; border-radius: 1.875em; cursor: pointer; color: rgb(192, 221, 211);}
+
+.button-projects button:hover{ box-shadow: 0em 0em 7.5em rgb(7, 17, 150) ;}
+
+/* cabeçalho */
+header{ padding: 2.5em 10%;}
+
+header >.layout{ display: flex; align-items: center; justify-content: space-between;} 
+
+header a {color: rgb(192, 221, 211); text-decoration: none;}
+
+header a:hover{ color: rgb(7, 17, 150); transform: scale(1.5);}
+
+header nav ul{ list-style-type:none;}
+
+header nav ul li{ display: inline-block;padding: 0 5em;}
+
+h2.title{color:rgb(192, 221, 211) ; font-size: 1.875em; text-align: center; }
+
+h2.title spam{color: rgb(7, 17, 150);}
+
+h1{color: rgb(192, 221, 211); font-size:5.6em;line-height: 1em;}
+
+p{color: rgb(192, 221, 211);margin: 2.5em 0.625em; font-size: 1.125em; }
+
+.right img{position: relative; border-radius: 1em; height: 50vh;} 
+
+/* banner */
+section.banner{padding: 2.5em 10%;}
+
+section.banner.flex{align-items: center; justify-content: center; gap: 5.625em;}
+
+.right img{position: relative; border-radius: 3.125em;} 
+
+/* reasons */
+section.reasons{padding: em 4%; }
+
+.reasons .reasons-box{ color:rgb(7, 17, 150); padding: 1.875em; border-radius: 0.9em; margin-top: 2.5em;text-align: center;width: 30%; height: 70vh;}
+
+.reasons .reasons-box i{font-size: 2.5em; color:rgb(192, 221, 211);} 
+
+.reasons .reasons-box h3{ font-size: 1.25em; margin: 0.9375em 0 ;}
+
+.reasons .reasons-box:hover{transform: scale(1.09);box-shadow: 0 0 0.3125em; color:rgb(192, 221, 211);}
+
+/* btn-portfolio */
+section.btn-portfolio {padding: 2.5em 4%;display: flex;justify-content: center; /* centraliza horizontalmente */}
+
+.button-portfolio button {white-space: nowrap;padding: 1.2em 3.5em; /* padding mais proporcional*/font-size: 1.125em;font-weight: 600;background-color: rgb(7, 17, 150);border: 0;border-radius: 3em;cursor: pointer;color: rgb(192, 221, 211);position: relative;animation:portfolio 3s ease-in-out infinite alternate;}
+
+@keyframes portfolio {
+  0% { top: 0; }
+  100% { top: 1em; }
+}
+
+.button-portfolio button:hover {box-shadow: 0 0 0.75em rgb(7, 17, 150);transform: scale(1.03); /*leve expansão */}
+
+/* about me page */
+section.about {padding: .1em;} 
+
+.left-2 img{ position: relative ; border-radius:1.25em;height: 60vh; width: auto;}
+
+section.about .flex{ align-items:center ; gap: 1.875em; margin: 1% 2em; padding: 1em; }
+
+.right-2 h1{color: rgb(192, 221, 211); font-size:3.375em;line-height: 1em;}
+
+.right-2 h1 spam{color:rgb(7, 17, 150);}
+
+.right-2 p spam{color:rgb(7, 17, 150); }
+
+.right-2 p {margin: 1.25em 0; text-align: justify; padding: 2em; height: auto; }
+
+.about .right-2 .button-linkedin button{width: 6.25em ; height: 6.25em;  font-size: 1.25em; border: 0; border-radius: 50%;cursor: pointer;} 
+
+.about .right-2 .button-linkedin {text-align: center; }
+
+/* footer */
+footer{padding: 0.625em; margin: 0.625em 0; color: antiquewhite; text-align: center;}
+
+/* projects */
+section.projects{ padding: 5em 4%; }
+
+.img-projects{ width: 22.5em; height: 28.75em;background-color:rgb(7, 17, 150) ; background-size: cover; background-position: 100% 0%; transition: 10s; position: relative; }
+
+.img-projects:hover{background-position: 100% 100%; }
+
+section.projects .flex{justify-content: space-around; margin-top: 3.125em;} 
+
+.overlay{ position: absolute; top: 0; left: 0; width: 100%;height: 100%; background-color: rgba(220, 230, 245, 0.342); display: flex; align-items: center; justify-content: center; font-size: 1.875em; }
+
+/* forms */
+section.forms{ padding: 3.75em 4%;}
+
+form{max-width: 31.25em; margin: 0 auto; display: flex; justify-content: center; flex-direction: column; gap: 0.9375em; margin-top: 2.1875em;}
+
+form input, form textarea{width: 100%; background-color:rgb(7, 17, 150) ;border: 0; outline: 0; padding: 0.9375em 0.625em; border-radius: 1.875em; font-size: 1.25em;}
+
+form input::placeholder{ color: antiquewhite;}
+
+form textarea::placeholder{ color: antiquewhite;}
+
+form textarea{ resize: none; max-height: 12.5em;}
+
+form .btn-send input{width: 6.25em; background-color: antiquewhite; color: black; font-weight: 100; cursor: pointer;}
+
+button:hover,form .btn-send input:hover {box-shadow: 0em 0em 0.5em rgb(7, 17, 150); transform: scale(1.10);}
+
+section.social {padding:2.5em 4% ;}
+
+.social .button-social{margin: 0 auto; margin-top: 3.4375em; text-align: center;}
+
+.social .button-social button{width:4.375em; height: 4.375em; font-size: 1.5625em; border-radius: 50%; border: none; color: rgb(7, 17, 150) ;}
